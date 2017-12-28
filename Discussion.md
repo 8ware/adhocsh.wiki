@@ -2,6 +2,8 @@
 Bash vs. Python
 ===============
 
+*The Bash implementation was removed with commit 177b4dc.*
+
 ### Bash
 + More interesting in terms of doing more with less (cooler as a hack)
 + Native support for completion (no extra layer)

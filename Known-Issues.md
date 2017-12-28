@@ -2,6 +2,8 @@
 Bash Implementation
 -------------------
 
+*The Bash implementation was removed with commit 177b4dc.*
+
 ### Taskwarrior
 
 * Taskwarrior has a very flexible input parser which allows both `modify 42`
